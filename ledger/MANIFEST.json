@@ -1,18 +1,18 @@
 {
- "exported_at_utc": "2026-11-30T03:16:08+00:00",
+ "exported_at_utc": "2026-11-30T22:46:34+00:00",
  "tables": {
   "daily_holdings": {
-   "rows": 21408,
-   "sha256": "e8c3302106d90e10227a7a83001d0bbd48078b90ee8a747872516d2b2c80e112",
-   "last_date": "2026-11-29"
+   "rows": 21493,
+   "sha256": "e41b82ae6e005b8841abcb57808334e6f918371f247fa3e76d127371e6460a16",
+   "last_date": "2026-11-30"
   },
   "positions": {
    "rows": 94,
-   "sha256": "0a3690e6285b58b20c78feaa7266dbb39283a6bcb9591bb14296160cc1f7f4c0"
+   "sha256": "acc7e93e69b483c28c83adb2debbe064923a7446919ab977814c6a71e5cb304e"
   },
   "transactions": {
-   "rows": 109,
-   "sha256": "1a3168579ca00515d142f876e6525bd4f05ad14edf83d6c267ce261e2e6b73da"
+   "rows": 111,
+   "sha256": "ac90c58e266424160eb4d1cfb2d710843a0ea954ab5939438811a1e03df0670d"
   },
   "portfolios": {
    "rows": 4,

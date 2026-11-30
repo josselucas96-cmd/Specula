@@ -35,10 +35,10 @@ nakamoto,ALCPB.PA,Capital B,Anchor,Tech,Europe,Pure,11.444,15244.78827096,7.5068
 nakamoto,ASST,Strive Asset Management,Anchor,Finance,USA,Pure,7.4374,4671.73366834,15.92,2026-05-11,,True
 nakamoto,CASH3.SA,Méliuz,Exploratory,Consumer,LatAm,Hybrid,3.0,34041.33987087,0.8813,2026-05-11,,True
 nakamoto,GS9.F,H100 Group,Exploratory,Healthcare,Europe,Hybrid,7.0,475831.99889389,0.1471,2026-05-11,,True
-nakamoto,MSTR,Strategy,Anchor,Tech,USA,Pure,31.2023,1726.19471327,180.757709,2026-05-11,,True
+nakamoto,MSTR,Strategy,Anchor,Tech,USA,Pure,35.1455,2215.36479142,158.644301,2026-05-11,,True
 nakamoto,MTPLF,Metaplanet,Anchor,Communication,Japan,Pure,31.2673,153243.86193776,2.040362,2026-05-11,,True
 nakamoto,OBTC3.SA,OranjeBTC,Exploratory,Finance,LatAm,Pure,8.0,56232.33252875,1.4227,2026-05-11,,True
-nakamoto,STRC,Strategy STRC Preferred,Income,Finance,USA,Pure,4.0,400.040004,99.99,2026-05-11,,True
+nakamoto,STRC,Strategy STRC Preferred,Income,Finance,USA,Pure,4.0,0,99.99,2026-05-11,2026-11-30,False
 nakamoto,SWC.L,Smarter Web Company,Exploratory,Communication,Europe,Pure,3.0,56583.07680606,0.5302,2026-05-11,,True
 test,0700.HK,Tencent Holdings Limited,Core,Communication,Asia ex-Japan,AI / Semi,2.748789,495.83307745,55.4378,2026-05-27,,True
 test,AMZN,Amazon,Obvious,Consumer Discretionary,USA,Cloud,6.0,259.94280433,230.82,2026-01-01,,True
