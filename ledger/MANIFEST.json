@@ -1,9 +1,9 @@
 {
- "exported_at_utc": "2026-12-29T04:12:06+00:00",
+ "exported_at_utc": "2026-12-29T17:29:51+00:00",
  "tables": {
   "daily_holdings": {
    "rows": 23873,
-   "sha256": "e9fbed8f8d7e9a9e9d79d694fcbef4c50b8ffad30501e83fa70221b89f825bc3",
+   "sha256": "dbf10b91e23bb62400adbda89e4b14250374d68d3a60f91d3f2f396757d0a119",
    "last_date": "2026-12-28"
   },
   "positions": {
